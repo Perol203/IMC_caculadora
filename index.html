@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora IMC</title>
+    <link rel="stylesheet" href="design.css">
+</head>
+<body>
+    <main class="container">
+        <section class="card">
+            <h1>Calculadora de IMC</h1>
+            <p class="subtitle">Descubra sua faixa de peso com base no Índice de Massa Corporal.</p>
+
+            <label for="peso">Peso (kg)</label>
+            <input type="number" id="peso" min="1" step="0.01" placeholder="Ex.: 70">
+
+            <label for="altura">Altura (m)</label>
+            <input type="number" id="altura" min="0.1" step="0.01" placeholder="Ex.: 1.75">
+
+            <button id="calcular" type="button">Calcular</button>
+
+            <p id="resultado" class="result">Seu IMC aparecerá aqui.</p>
+            <p id="classificacao" class="classification"></p>
+        </section>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
